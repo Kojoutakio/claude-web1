@@ -1,7 +1,7 @@
 import type { Profile, Project } from '@/types'
 
 export const profile: Profile = {
-  name: 'Arief Nusa',
+  name: 'Kojouta',
   title: 'Creative Developer & 3D Artist',
   tagline: 'Membangun pengalaman digital yang tak terlupakan',
   bio: 'Saya adalah developer kreatif yang menggabungkan seni 3D, desain UI/UX, dan teknologi web terkini untuk menghadirkan pengalaman digital yang memukau.',
